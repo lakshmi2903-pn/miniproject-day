@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css MiniProject Day 10</title>
+    <link rel="stylesheet" href="csmp10.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <h1>MiniProject No 1: Blog Layout</h1>
+    <header>
+        <h1 class="title1">My Blog</h1>
+    </header>
+    <main>
+        <div class="container1">
+            <article>
+                <h3 class="head">Article 1</h3>
+                <p class="sub-head">Lorem ipsum dolor sit amet, consectetur adipiscing elit Nulla facilisi.</p>
+            </article>
+            <article>
+                <h3 class="head">Article 2</h3>
+                <p class="sub-head">Quiscique ac jsuto eros sceleorisque lacreet. Fusce non neque id punus.</p>
+            </article>
+            <article>
+                <h3 class="head">Article 3</h3>
+                <p class="sub-head">Aliquam erat volupat Vestibulam ante ipsum prims in facibus oro lutcus.</p>
+            </article>
+        </div>
+        <section class="sidebar01">
+            <h3 class="sb-head">Sidebar</h3>
+            <p class="sb-txt">Related content, categories, or advertiments can go here.</p>
+        </section>
+    </main><br>
+    <hr><br>
+    <h1>MiniProject No 2: Product Showcase</h1>
+    <div class="container2 m-5">
+        <div class="row">
+            <div class="col-12 cols-sm-8 col-mad-6 col-lg-4">
+                <div class="card">
+                    <img src="mp img/shoes1.png" alt="shoes" class="card-img">
+                    <div class="card-img-overlay d-flex justify-content-end">
+                        <a href="#" class="card-link text-danger like">
+                            <i class="fa fa-heart"></i>
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <h4 class="card-title">Vans Sk8-Hi MTE Shoes</h4>
+                        <h6 class="card-subtitle mb-2 text-muted">Style: VA33TXRJ5</h6>
+                        <p class="card-text">
+                            The Vans All-Weather MTE Collection features footwear and apparel designed to withstand the
+                            elements whilst still looking cool. </p>
+                        <div class="options d-flex flex-fill gap-3">
+                            <select class="custom-select mr-4 p-3 ">
+                                <option selected>Color</option>
+                                <option value="1">Green</option>
+                                <option value="2">Blue</option>
+                                <option value="3">Red</option>
+                            </select>
+                            <select class="custom-select ml-4 p-3">
+                                <option selected>Size</option>
+                                <option value="1">41</option>
+                                <option value="2">42</option>
+                                <option value="3">43</option>
+                            </select>
+                        </div>
+                        <div class="buy d-flex justify-content-between align-items-center">
+                            <div class="price text-success">
+                                <h5 class="mt-4">$125</h5>
+                            </div>
+                            <a href="#" class="btn btn-danger mt-3"><i class="fas fa-shopping-cart"></i> Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br>
+    <hr><br>
+    <h1>MiniProject No 3:Responsive Photo Gallery Description</h1>
+    <div class="gallery-container">
+        <div class="gallery-item item-1">
+            <img src="mp img/rose.avif" alt="Photo 1">
+        </div>
+        <div class="gallery-item item-2">
+            <img src="mp img/bike" alt="Photo 2">
+        </div>
+        <div class="gallery-item item-3 wide">
+            <img src="mp img/camera.avif" alt="Photo 3 Wide">
+        </div>
+        <div class="gallery-item item-4 tall">
+            <img src="mp img/mnt.jfif" alt="Photo 4 Tall">
+        </div>
+        <div class="gallery-item item-5">
+            <img src="mp img/car.avif" alt="Photo 5">
+        </div>
+        <div class="gallery-item item-6 wide-tall">
+            <img src="mp img/route.avif" alt="Photo 6 Wide Tall">
+        </div>
+        <div class="gallery-item item-7">
+            <img src="mp img/cyclone.avif" alt="Photo 7">
+        </div>
+    </div>
+    <br>
+    <hr><br>
+    <h1>MiniProject No 4:Dashboard Layout </h1>
+    <header class="db-head">Dashboard</header>
+    <section class="db-container">
+        <div class="sidebar-db">
+            <p class="sb">Home</p>
+            <p class="sb">Reports</p>
+            <p class="sb">Settings</p>
+        </div>
+        <div class="main-db">
+            <h2 class="title-db">Main Content</h2>
+            <button class="btn-db">Cart 1</button>
+            <button class="btn-db">Cart 2</button>
+            <button class="btn-db">Cart 3</button>
+        </div>
+    </section>
+    <footer class="foot-db">&copy;2025 Dashboard Inc.</footer>
+    <br>
+    <hr><br>
+    <h1>MiniProject No 5:Admin Panel Grid</h1>
+    <section class="sec5">
+        <div class="admin-panel-container">
+            <nav class="main-nav">Navigation Bar</nav>
+            <aside class="sidebar">
+                <h3>Menu</h3>
+                <ul>
+                    <li>Dashboard</li>
+                    <li>Users</li>
+                    <li>Settings</li>
+                </ul>
+            </aside>
+            <main class="content">
+                <h2>Content Widgets</h2>
+                <div class="widget-container">
+                    <div class="widget">Widget 1</div>
+                    <div class="widget">Widget 2</div>
+                    <div class="widget">Widget 3</div>
+                    <div class="widget">Widget 4</div>
+                </div>
+            </main>
+            <footer class="footer">
+                © Admin Panel 2025
+            </footer>
+        </div>
+    </section>
+    <br>
+    <hr><br>
+    <h1>MiniProject No 6:E-Learning Course Layout</h1>
+    <div class="grid-container">
+        <div class="course-card">
+            <div class="course-thumbnail">
+                <img src="mp img/java1.jfif" alt="">
+            </div>
+            <h3>Java Course</h3>
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 75%; ">
+                    <p></p>
+                </div>
+            </div>
+            <p>75% Complete</p>
+        </div>
+        <div class="course-card">
+            <div class="course-thumbnail">
+                <img src="mp img/pyai.jfif">
+            </div>
+            <h3>Python AI Course</h3>
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 25%;">
+                    <p></p>
+                </div>
+            </div>
+            <p>25% Complete</p>
+        </div>
+        <div class="course-card">
+            <div class="course-thumbnail">
+                <img src="mp img/htmlimg.jfif" alt="">
+            </div>
+            <h3>HTML Course</h3>
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 50%;">
+                    <p></p>
+                </div>
+            </div>
+            <p>50% Complete</p>
+        </div>
+    </div>
+    <br>
+    <hr><br>
+    <h1>MiniProject No 7: Real Estate List</h1>
+    <div class="grid-container2">
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/apart1.jfif">
+            </div>
+            <div class="listing-details">
+                <h3>Modern Apartment</h3>
+                <p class="price">$1,200/mo</p>
+                <p class="description">Spacious 2 bed, 2 bath apartment in the city center. Close to all amenities.</p>
+            </div>
+        </div>
+
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/pool2.jfif" height="190px">
+            </div>
+            <div class="listing-details">
+                <h3>Luxury Villa with Pool</h3>
+                <p class="price">$4,500/mo</p>
+                <p class="description">Stunning 4 bed villa with private pool and garden. Perfect for families.</p>
+            </div>
+        </div>
+
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/studio.jfif" height="190px">
+            </div>
+            <div class="listing-details">
+                <h3>Cozy Studio</h3>
+                <p class="price">$800/mo</p>
+                <p class="description">Compact studio apartment, ideal for students or young professionals.</p>
+            </div>
+        </div>
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/sbhome.jfif">
+            </div>
+            <div class="listing-details">
+                <h3>Suburban Home</h3>
+                <p class="price">$2,100/mo</p>
+                <p class="description">3 bed, 2 bath family home in a quiet neighborhood with a yard.</p>
+            </div>
+        </div>
+
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/penthouse.jfif">
+            </div>
+            <div class="listing-details">
+                <h3>Penthouse Suite</h3>
+                <p class="price">$6,000/mo</p>
+                <p class="description">Exclusive penthouse with panoramic city views and luxury finishes.</p>
+            </div>
+        </div>
+        <div class="listing-card span-2-rows">
+            <div class="listing-image">
+                <img src="mp img/downtown.jfif" height="190px">
+            </div>
+            <div class="listing-details">
+                <h3>Downtown Loft</h3>
+                <p class="price">$1,800/mo</p>
+                <p class="description">Open-plan loft with industrial design and large windows.</p>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <hr>
+    <h1>MiniProject No 8: </h1>
+    <div class="faq-container">
+
+        <!-- FAQ Item 1 -->
+        <div class="faq-item">
+            <button class="question" onclick="toggleAnswer('faq1')">
+                How do I reset my password?
+            </button>
+            <div class="answer" id="faq1">
+                <p>You can reset your password by visiting the [Forgot Password Page](https://example.com/forgot) and
+                    entering your registered email address. A reset link will be sent to you shortly.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+            <button class="question" onclick="toggleAnswer('faq2')">
+                What payment methods do you accept?
+            </button>
+            <div class="answer" id="faq2">
+                <p>We accept all major credit cards (Visa, MasterCard, Amex) as well as PayPal and Apple Pay.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+            <button class="question" onclick="toggleAnswer('faq3')">
+                Can I change my order after placing it?
+            </button>
+            <div class="answer" id="faq3">
+                <p>Orders can usually be changed within the first 24 hours of purchase. Please contact our [support
+                    team](mailto:support@example.com) immediately for assistance.</p>
+            </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+            <button class="question" onclick="toggleAnswer('faq4')">
+                Do you offer international shipping?
+            </button>
+            <div class="answer" id="faq4">
+                <p>Yes, we offer international shipping to over 50 countries. Shipping costs and delivery times vary by
+                    destination.</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        function toggleAnswer(id) {
+            const answer = document.getElementById(id);
+            answer.classList.toggle('is-open');
+        }
+    </script>
+
+
+</body>
+
+</html>
